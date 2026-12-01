@@ -7,9 +7,9 @@
 - 🚀 **Tutorial:** [docs/tutorial.md](docs/tutorial.md), from a fresh clone to a leaderboard submission
 
 ## News
-
+- **2026-12:** The ground-truth chart images are now available on request. Email us to get access.
 - **2026-11:** We updated the [running tutorial](docs/tutorial.md). It now runs a coding agent ([OpenAI Codex CLI](https://github.com/openai/codex) or [Claude Code](https://code.claude.com/docs)) inside a Docker container on every sample, handles usage limits, keeps each model's answers separate, and builds the submission file in one command.
-- **Coming soon:** leaderboard results for new models (e.g. Codex-gpt-6-astra).
+
 
 ## Dataset
 
@@ -52,3 +52,6 @@ The `t2v_eval` package in this repository is the scoring engine behind the leade
     url={https://openreview.net/forum?id=noorBEVR4k}
 }
 ```
+## Contact
+- Ngoc Gia Hy Nguyen: nngu0448@uni.sydney.edu.au
+- Dr. Jonathan K. Kummerfeld: jonathan.kummerfeld@sydney.edu.au
